@@ -3,6 +3,10 @@
     padding: 0;
     box-sizing: border-box;
 }
+<<<<<<< HEAD
+=======
+
+>>>>>>> 9dd4c47ae8ddf6d145b5633ce38fd3562524a21a
 body{
     background-image: url("../IMG/Veterinaria.png");
     background-size: cover;
@@ -30,6 +34,7 @@ body{
     background: #008000;
     cursor: pointer;
 }
+<<<<<<< HEAD
 #mostrar{
     display: none;
     margin: 0 15px;
@@ -37,6 +42,8 @@ body{
     background: #008000;
     cursor: pointer;
 }
+=======
+>>>>>>> 9dd4c47ae8ddf6d145b5633ce38fd3562524a21a
 #editar{
     margin: 0 15px;
     padding: 5px 5px;
@@ -55,11 +62,15 @@ body{
     background: #f00;
     cursor: pointer;
 }
+<<<<<<< HEAD
 #resultados{
     margin: auto;
 }
 #guardar:hover,
 #mostrar:hover,
+=======
+#guardar:hover,
+>>>>>>> 9dd4c47ae8ddf6d145b5633ce38fd3562524a21a
 #editar:hover, 
 #eliminarE:hover,
 #eliminarM:hover{
